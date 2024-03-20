@@ -1,7 +1,7 @@
 The user permissions can be found in the `admin_permissions` table. 
 
 In the MWB Partners Admin web app, the permissions are as follows:
-* `is_admin`: the user has access to all organizations and centers.
+* `is_admin`: the user has access to all organizations and centers.<br>
 The main menu contains `Dashboard`, `Mentors`, `Students`, and `Centers`.
 
 * `is_org_manager`: the user has access to his/her organization (according to the `manager_id` field from the `organizations` table) and associated centers.
