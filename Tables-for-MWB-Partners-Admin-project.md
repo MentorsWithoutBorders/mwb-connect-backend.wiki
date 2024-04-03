@@ -1,4 +1,4 @@
-For the MWB Partners Admin project we are using the following tables:
+For the MWB Partners Admin project we are only using the following tables:
 * `admin_permissions`
 * `users`
 * `users_courses`
